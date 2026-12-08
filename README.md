@@ -1,8 +1,7 @@
 ## Hi, I'm Ruslan <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px">
 
-👨‍💻ML Engineer/Data Scientist
-
-💻Web Developer enthusiast
+- 👨‍💻 ML Engineer / Data Scientist
+- 💻 Analytics
 
 
 ## 🌐 Socials:
